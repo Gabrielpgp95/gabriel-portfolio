@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trimite un email | PInstall</title>
+<meta name="description" content="Trimite-ne detaliile lucrării și revenim cu o ofertă. Automatizări porți, camere de supraveghere și sisteme de parcare în Timișoara.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --graphite: #2B3138;
+  --steel: #E6E9EC;
+  --paper: #F7F8F9;
+  --ink: #1D2228;
+  --muted: #5B6670;
+  --amber: #F2A900;
+  --amber-deep: #C98A00;
+  --line: #CDD3D9;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Archivo', system-ui, sans-serif;
+  font-size: 1.0625rem; line-height: 1.6;
+  color: var(--ink); background: var(--paper);
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+.wrap { max-width: 1140px; margin: 0 auto; padding: 0 1.25rem; width: 100%; }
+
+.site-header { background: var(--graphite); color: #fff; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; }
+.logo {
+  display: flex; align-items: center; gap: .55rem; color: inherit;
+  font-weight: 800; font-stretch: 75%; font-size: 1.7rem; text-decoration: none; letter-spacing: -0.01em;
+}
+.logo-mark { width: 34px; height: 34px; border-radius: 4px; background: var(--amber); color: var(--graphite); display: grid; place-items: center; font-size: 1.4rem; }
+.back { color: #fff; opacity: .85; text-decoration: none; font-weight: 500; }
+.back:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-color: var(--amber); }
+
+main { flex: 1; padding: 3.5rem 0 4rem; }
+.layout { display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; align-items: start; }
+h1 { font-size: clamp(2.2rem, 5vw, 3rem); font-weight: 800; font-stretch: 75%; line-height: 1.05; letter-spacing: -0.01em; margin-bottom: 1rem; }
+.lead { font-size: 1.2rem; color: var(--muted); max-width: 46ch; margin-bottom: 1.5rem; }
+.alt { color: var(--muted); }
+.alt a { color: var(--ink); font-weight: 700; }
+
+form {
+  background: #fff; border: 1px solid var(--line); border-radius: 8px;
+  padding: 1.75rem; display: grid; gap: 1rem;
+}
+.field { display: grid; gap: .35rem; }
+.field label { font-weight: 600; font-size: .95rem; }
+.field input, .field select, .field textarea {
+  font: inherit; font-size: 16px; padding: .7rem .8rem;
+  border: 1px solid #AEB7BF; border-radius: 6px; background: #fff; color: var(--ink); width: 100%;
+}
+.field textarea { min-height: 140px; resize: vertical; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+#customSubject { display: none; }
+#customSubject.show { display: grid; }
+
+.btn {
+  display: inline-flex; justify-content: center; align-items: center;
+  padding: .85rem 1.4rem; font: inherit; font-weight: 700;
+  border: 2px solid transparent; border-radius: 6px; cursor: pointer; text-decoration: none;
+  background: var(--amber); color: var(--ink); transition: background-color .15s;
+}
+.btn:hover { background: var(--amber-deep); }
+.btn:disabled { opacity: .6; cursor: wait; }
+
+.status { font-weight: 600; min-height: 1.4em; }
+.status.error { color: #B3261E; }
+.status.ok { color: #1E6B3A; }
+
+.site-footer { background: var(--ink); color: #AEB7BF; padding: 1.75rem 0; font-size: .95rem; }
+.site-footer strong { color: #fff; }
+
+@media (max-width: 820px) {
+  .layout, .field-row { grid-template-columns: 1fr; }
+  main { padding: 2.5rem 0 3rem; }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="logo"><span class="logo-mark">P</span>PInstall</a>
+    <a href="index.html" class="back">Înapoi la site</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap layout">
+    <div>
+      <h1>Trimite-ne un email</h1>
+      <p class="lead">Spune-ne ce lucrare ai în minte și unde se află. Revenim cu întrebări sau direct cu o ofertă.</p>
+      <p class="alt">Te grăbești? Sună la <a href="tel:+40722551162">0722 551 162</a> sau scrie pe <a href="https://wa.me/40722551162" target="_blank" rel="noopener">WhatsApp</a>.</p>
+    </div>
+
+    <form id="mailForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
+      <input type="hidden" name="access_key" value="5321c392-1182-43f6-b385-3c56aa24298e">
+      <input type="hidden" name="subject" id="finalSubject" value="Cerere nouă de pe site-ul PInstall">
+      <input type="hidden" name="from_name" value="Site PInstall">
+
+      <div class="field">
+        <label for="subjectSelect">Ce te interesează</label>
+        <select id="subjectSelect" name="project_type" required>
+          <option value="">Alege un serviciu</option>
+          <option>Automatizare poartă batantă</option>
+          <option>Automatizare poartă culisantă</option>
+          <option>Reparație poartă automată</option>
+          <option>Camere de supraveghere</option>
+          <option>Sistem de parcare / barieră</option>
+          <option>Ușă automată / control acces</option>
+          <option>Contract de mentenanță</option>
+          <option>Panouri fotovoltaice</option>
+          <option value="custom">Altceva</option>
+        </select>
+      </div>
+
+      <div class="field" id="customSubject">
+        <label for="customSubjectInput">Despre ce e vorba</label>
+        <input type="text" id="customSubjectInput" name="custom_subject">
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="phone">Telefon</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="message">Detalii</label>
+        <textarea id="message" name="message" required placeholder="ex. poartă batantă din fier, 2 canate, 4 m lățime, Dumbrăvița"></textarea>
+      </div>
+
+      <p class="status" id="status" role="status"></p>
+      <button type="submit" class="btn" id="sendBtn">Trimite emailul</button>
+    </form>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>PInstall</strong> · Timișoara · &copy; <span id="year">2026</span></p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const form = document.getElementById('mailForm');
+  const select = document.getElementById('subjectSelect');
+  const customBox = document.getElementById('customSubject');
+  const customInput = document.getElementById('customSubjectInput');
+  const finalSubject = document.getElementById('finalSubject');
+  const status = document.getElementById('status');
+  const sendBtn = document.getElementById('sendBtn');
+
+  // Preselect a service when linked as mail.html?serviciu=...
+  const pre = new URLSearchParams(location.search).get('serviciu');
+  if (pre && [...select.options].some(o => o.value === pre)) select.value = pre;
+
+  select.addEventListener('change', () => {
+    const custom = select.value === 'custom';
+    customBox.classList.toggle('show', custom);
+    if (!custom) customInput.value = '';
+  });
+
+  function fail(msg, field) {
+    status.className = 'status error';
+    status.textContent = msg;
+    if (field) field.focus();
+  }
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+
+    if (!select.value) return fail('Alege serviciul care te interesează.', select);
+    if (select.value === 'custom' && !customInput.value.trim()) return fail('Scrie pe scurt despre ce e vorba.', customInput);
+    if (!form.email.checkValidity()) return fail('Verifică adresa de email.', form.email);
+    if (!form.phone.value.trim()) return fail('Lasă-ne un număr de telefon ca să te putem suna.', form.phone);
+    if (!form.message.value.trim()) return fail('Descrie pe scurt lucrarea.', form.message);
+
+    const topic = select.value === 'custom' ? customInput.value.trim() : select.value;
+    finalSubject.value = 'Cerere site PInstall: ' + topic;
+
+    status.className = 'status';
+    status.textContent = 'Se trimite…';
+    sendBtn.disabled = true;
+
+    fetch(form.action, { method: 'POST', body: new FormData(form) })
+      .then(r => r.json())
+      .then(data => {
+        if (data.success) {
+          form.reset();
+          customBox.classList.remove('show');
+          status.className = 'status ok';
+          status.textContent = 'Mesajul a fost trimis. Revenim în cel mai scurt timp.';
+        } else {
+          fail('Mesajul nu a putut fi trimis. Încearcă din nou sau sună-ne la 0722 551 162.');
+        }
+      })
+      .catch(() => fail('Nu există conexiune la internet. Încearcă din nou sau sună-ne la 0722 551 162.'))
+      .finally(() => { sendBtn.disabled = false; });
+  });
+</script>
+</body>
+</html>
