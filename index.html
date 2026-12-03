@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>document.documentElement.classList.add('js');</script>
+<title>PInstall | Automatizări porți și sisteme de supraveghere în Timișoara</title>
+<meta name="description" content="Montaj, service și mentenanță pentru automatizări porți batante și culisante, camere de supraveghere, sisteme de parcare și uși automate în Timișoara și împrejurimi. Ofertă gratuită.">
+<meta property="og:title" content="PInstall | Automatizări porți în Timișoara">
+<meta property="og:description" content="Montaj și service pentru porți automate, camere de supraveghere și sisteme de parcare. Ofertă gratuită.">
+<meta property="og:image" content="pb.svg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "PInstall",
+  "description": "Automatizări porți, camere de supraveghere, sisteme de parcare și uși automate.",
+  "telephone": "+40722551162",
+  "areaServed": "Timișoara și împrejurimi",
+  "address": { "@type": "PostalAddress", "addressLocality": "Timișoara", "addressRegion": "Timiș", "addressCountry": "RO" },
+  "openingHours": "Mo-Fr 09:00-18:00"
+}
+</script>
+
+<style>
+:root {
+  --graphite: #2B3138;
+  --graphite-2: #3A424B;
+  --steel: #E6E9EC;
+  --paper: #F7F8F9;
+  --ink: #1D2228;
+  --muted: #5B6670;
+  --amber: #F2A900;
+  --amber-deep: #C98A00;
+  --line: #CDD3D9;
+  --wrap: 1140px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Archivo', system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: inherit; }
+
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 1.25rem; }
+
+h1, h2, h3 {
+  font-stretch: 75%;
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+
+h2 { font-size: clamp(2rem, 4.5vw, 3rem); margin-bottom: 1rem; }
+h3 { font-size: 1.5rem; margin-bottom: .4rem; }
+
+.lead { font-size: 1.2rem; color: var(--muted); max-width: 60ch; }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; gap: .5rem;
+  padding: .85rem 1.4rem;
+  font: inherit; font-weight: 700;
+  text-decoration: none;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color .15s, border-color .15s, color .15s;
+}
+.btn-primary { background: var(--amber); color: var(--ink); }
+.btn-primary:hover { background: var(--amber-deep); }
+.btn-outline { border-color: currentColor; color: inherit; background: transparent; }
+.btn-outline:hover { background: rgba(255,255,255,.08); }
+
+/* Header */
+.site-header {
+  background: var(--graphite);
+  color: #fff;
+  position: sticky; top: 0; z-index: 50;
+}
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; min-height: 68px;
+}
+.logo {
+  display: flex; align-items: center; gap: .55rem;
+  font-weight: 800; font-stretch: 75%; font-size: 1.7rem;
+  text-decoration: none; letter-spacing: -0.01em;
+}
+.logo-mark {
+  width: 34px; height: 34px; border-radius: 4px;
+  background: var(--amber); color: var(--graphite);
+  display: grid; place-items: center; font-size: 1.4rem;
+}
+.main-nav ul { display: flex; gap: 1.75rem; list-style: none; }
+.main-nav a { text-decoration: none; font-weight: 500; opacity: .85; }
+.main-nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-color: var(--amber); }
+.header-phone { font-weight: 700; text-decoration: none; white-space: nowrap; }
+.header-phone span { color: var(--amber); }
+.nav-toggle {
+  display: none; background: none; border: 2px solid rgba(255,255,255,.4);
+  color: #fff; border-radius: 6px; padding: .35rem .7rem; font: inherit; cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  background: var(--graphite);
+  color: #fff;
+  padding: 3.5rem 0 0;
+  overflow: hidden;
+}
+.hero .wrap {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 2.5rem;
+  align-items: end;
+}
+.hero-text { padding-bottom: 4rem; }
+.hero h1 {
+  font-size: clamp(2.6rem, 6.5vw, 4.6rem);
+  margin-bottom: 1.25rem;
+}
+.hero p { font-size: 1.2rem; color: #C9D0D6; max-width: 46ch; margin-bottom: 2rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 1.5rem; }
+.hero-note { font-size: .95rem; color: #AEB7BF; }
+
+.gate-art { width: 100%; height: auto; }
+.gate-art .leaf { transform-box: view-box; }
+.gate-art .leaf-l { transform-origin: 62px 0; animation: openLeft 2.6s .8s cubic-bezier(.45,0,.25,1) forwards; }
+.gate-art .leaf-r { transform-origin: 458px 0; animation: openRight 2.6s .8s cubic-bezier(.45,0,.25,1) forwards; }
+.gate-art .lamp { animation: blink .5s .8s 6 steps(1); }
+@keyframes openLeft { to { transform: scaleX(.18); } }
+@keyframes openRight { to { transform: scaleX(.18); } }
+@keyframes blink { 50% { fill: #5a4a1a; } }
+
+/* Sections */
+section { padding: 5rem 0; }
+.section-head { margin-bottom: 2.5rem; }
+
+/* Gates focus */
+.gates { background: var(--paper); }
+.gates-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start;
+}
+.gates-photo { border-radius: 8px; overflow: hidden; aspect-ratio: 4 / 3; background: var(--steel); position: relative; }
+.gates-photo img { width: 100%; height: 100%; object-fit: cover; }
+.gate-types { list-style: none; border-top: 2px solid var(--ink); }
+.gate-types li { padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+.gate-types p { color: var(--muted); }
+
+/* Park scene: final state is the default; the animation plays once when it scrolls into view. */
+.park-scene { display: block; width: 100%; height: 100%; }
+.park-scene * { transform-box: view-box; }
+.park-scene .arm { transform-origin: 165px 220px; }
+.c1{transform:translate(337.50px,180.00px) rotate(90.00deg)}
+.c2{transform:translate(117.50px,58.00px) rotate(-90.00deg)}
+.c3{transform:translate(282.50px,58.00px) rotate(-90.00deg)}
+@media (prefers-reduced-motion: no-preference) {
+  .js .park-scene:not(.in-view) .pcar { opacity: 0; }
+  .park-scene.in-view .c1 { animation: c1 4s linear .3s both; }
+  .park-scene.in-view .c2 { animation: c2 4s linear 3.6s both; }
+  .park-scene.in-view .c3 { animation: c3 4s linear 6.9s both; }
+  .park-scene.in-view .arm { animation: arm 11s ease-in-out both; }
+}
+@keyframes c1{0.00%{transform:translate(200.00px,320.00px) rotate(-90.00deg)}2.08%{transform:translate(200.00px,319.58px) rotate(-90.00deg)}4.17%{transform:translate(200.00px,318.30px) rotate(-90.00deg)}6.25%{transform:translate(200.00px,316.19px) rotate(-90.00deg)}8.33%{transform:translate(200.00px,313.24px) rotate(-90.00deg)}10.42%{transform:translate(200.00px,309.48px) rotate(-90.00deg)}12.50%{transform:translate(200.00px,304.90px) rotate(-90.00deg)}14.58%{transform:translate(200.00px,299.55px) rotate(-90.00deg)}16.67%{transform:translate(200.00px,293.43px) rotate(-90.00deg)}18.75%{transform:translate(200.00px,286.58px) rotate(-90.00deg)}20.83%{transform:translate(200.00px,279.02px) rotate(-90.00deg)}22.92%{transform:translate(200.00px,270.78px) rotate(-90.00deg)}25.00%{transform:translate(200.00px,261.91px) rotate(-90.00deg)}27.08%{transform:translate(200.00px,252.44px) rotate(-90.00deg)}29.17%{transform:translate(200.00px,242.41px) rotate(-90.00deg)}31.25%{transform:translate(200.00px,231.86px) rotate(-90.00deg)}33.33%{transform:translate(200.00px,220.84px) rotate(-90.00deg)}35.42%{transform:translate(200.00px,209.39px) rotate(-90.00deg)}37.50%{transform:translate(200.00px,197.57px) rotate(-90.00deg)}39.58%{transform:translate(200.00px,185.43px) rotate(-90.00deg)}41.67%{transform:translate(200.00px,173.01px) rotate(-90.00deg)}43.75%{transform:translate(200.00px,160.37px) rotate(-90.00deg)}45.83%{transform:translate(200.00px,147.57px) rotate(-90.00deg)}47.92%{transform:translate(200.00px,134.65px) rotate(-89.31deg)}50.00%{transform:translate(202.54px,122.04px) rotate(-64.02deg)}52.08%{transform:translate(211.95px,113.60px) rotate(-20.41deg)}54.17%{transform:translate(224.68px,112.00px) rotate(0.00deg)}56.25%{transform:translate(237.49px,112.00px) rotate(0.00deg)}58.33%{transform:translate(250.12px,112.00px) rotate(0.00deg)}60.42%{transform:translate(262.54px,112.00px) rotate(0.00deg)}62.50%{transform:translate(274.69px,112.00px) rotate(0.00deg)}64.58%{transform:translate(286.51px,112.00px) rotate(0.00deg)}66.67%{transform:translate(297.96px,112.00px) rotate(0.00deg)}68.75%{transform:translate(308.98px,112.00px) rotate(0.00deg)}70.83%{transform:translate(319.52px,112.25px) rotate(7.07deg)}72.92%{transform:translate(329.00px,115.27px) rotate(31.74deg)}75.00%{transform:translate(335.22px,122.23px) rotate(65.07deg)}77.08%{transform:translate(337.37px,130.79px) rotate(84.40deg)}79.17%{transform:translate(337.50px,139.02px) rotate(90.00deg)}81.25%{transform:translate(337.50px,146.58px) rotate(90.00deg)}83.33%{transform:translate(337.50px,153.43px) rotate(90.00deg)}85.42%{transform:translate(337.50px,159.55px) rotate(90.00deg)}87.50%{transform:translate(337.50px,164.90px) rotate(90.00deg)}89.58%{transform:translate(337.50px,169.48px) rotate(90.00deg)}91.67%{transform:translate(337.50px,173.24px) rotate(90.00deg)}93.75%{transform:translate(337.50px,176.19px) rotate(90.00deg)}95.83%{transform:translate(337.50px,178.30px) rotate(90.00deg)}97.92%{transform:translate(337.50px,179.58px) rotate(90.00deg)}100.00%{transform:translate(337.50px,180.00px) rotate(90.00deg)}}
+@keyframes c2{0.00%{transform:translate(200.00px,320.00px) rotate(-90.00deg)}2.08%{transform:translate(200.00px,319.65px) rotate(-90.00deg)}4.17%{transform:translate(200.00px,318.59px) rotate(-90.00deg)}6.25%{transform:translate(200.00px,316.84px) rotate(-90.00deg)}8.33%{transform:translate(200.00px,314.39px) rotate(-90.00deg)}10.42%{transform:translate(200.00px,311.26px) rotate(-90.00deg)}12.50%{transform:translate(200.00px,307.47px) rotate(-90.00deg)}14.58%{transform:translate(200.00px,303.02px) rotate(-90.00deg)}16.67%{transform:translate(200.00px,297.94px) rotate(-90.00deg)}18.75%{transform:translate(200.00px,292.25px) rotate(-90.00deg)}20.83%{transform:translate(200.00px,285.97px) rotate(-90.00deg)}22.92%{transform:translate(200.00px,279.14px) rotate(-90.00deg)}25.00%{transform:translate(200.00px,271.77px) rotate(-90.00deg)}27.08%{transform:translate(200.00px,263.91px) rotate(-90.00deg)}29.17%{transform:translate(200.00px,255.58px) rotate(-90.00deg)}31.25%{transform:translate(200.00px,246.82px) rotate(-90.00deg)}33.33%{transform:translate(200.00px,237.67px) rotate(-90.00deg)}35.42%{transform:translate(200.00px,228.16px) rotate(-90.00deg)}37.50%{transform:translate(200.00px,218.35px) rotate(-90.00deg)}39.58%{transform:translate(200.00px,208.26px) rotate(-90.00deg)}41.67%{transform:translate(200.00px,197.95px) rotate(-90.00deg)}43.75%{transform:translate(200.00px,187.46px) rotate(-90.00deg)}45.83%{transform:translate(200.00px,176.83px) rotate(-90.00deg)}47.92%{transform:translate(200.00px,166.10px) rotate(-90.00deg)}50.00%{transform:translate(200.00px,155.33px) rotate(-90.00deg)}52.08%{transform:translate(200.00px,144.56px) rotate(-90.00deg)}54.17%{transform:translate(199.99px,133.84px) rotate(-92.13deg)}56.25%{transform:translate(198.08px,123.44px) rotate(-111.10deg)}58.33%{transform:translate(191.63px,115.38px) rotate(-146.52deg)}60.42%{transform:translate(181.92px,112.20px) rotate(-174.28deg)}62.50%{transform:translate(171.84px,112.00px) rotate(-180.00deg)}64.58%{transform:translate(162.03px,112.00px) rotate(-180.00deg)}66.67%{transform:translate(152.52px,112.00px) rotate(-180.00deg)}68.75%{transform:translate(143.37px,112.00px) rotate(-180.00deg)}70.83%{transform:translate(134.61px,111.99px) rotate(-179.25deg)}72.92%{transform:translate(126.46px,110.54px) rotate(-157.46deg)}75.00%{transform:translate(120.42px,105.69px) rotate(-124.32deg)}77.08%{transform:translate(117.87px,98.84px) rotate(-98.81deg)}79.17%{transform:translate(117.50px,92.03px) rotate(-90.00deg)}81.25%{transform:translate(117.50px,85.75px) rotate(-90.00deg)}83.33%{transform:translate(117.50px,80.06px) rotate(-90.00deg)}85.42%{transform:translate(117.50px,74.98px) rotate(-90.00deg)}87.50%{transform:translate(117.50px,70.53px) rotate(-90.00deg)}89.58%{transform:translate(117.50px,66.74px) rotate(-90.00deg)}91.67%{transform:translate(117.50px,63.61px) rotate(-90.00deg)}93.75%{transform:translate(117.50px,61.16px) rotate(-90.00deg)}95.83%{transform:translate(117.50px,59.41px) rotate(-90.00deg)}97.92%{transform:translate(117.50px,58.35px) rotate(-90.00deg)}100.00%{transform:translate(117.50px,58.00px) rotate(-90.00deg)}}
+@keyframes c3{0.00%{transform:translate(200.00px,320.00px) rotate(-90.00deg)}2.08%{transform:translate(200.00px,319.65px) rotate(-90.00deg)}4.17%{transform:translate(200.00px,318.59px) rotate(-90.00deg)}6.25%{transform:translate(200.00px,316.84px) rotate(-90.00deg)}8.33%{transform:translate(200.00px,314.39px) rotate(-90.00deg)}10.42%{transform:translate(200.00px,311.26px) rotate(-90.00deg)}12.50%{transform:translate(200.00px,307.47px) rotate(-90.00deg)}14.58%{transform:translate(200.00px,303.02px) rotate(-90.00deg)}16.67%{transform:translate(200.00px,297.94px) rotate(-90.00deg)}18.75%{transform:translate(200.00px,292.25px) rotate(-90.00deg)}20.83%{transform:translate(200.00px,285.97px) rotate(-90.00deg)}22.92%{transform:translate(200.00px,279.14px) rotate(-90.00deg)}25.00%{transform:translate(200.00px,271.77px) rotate(-90.00deg)}27.08%{transform:translate(200.00px,263.91px) rotate(-90.00deg)}29.17%{transform:translate(200.00px,255.58px) rotate(-90.00deg)}31.25%{transform:translate(200.00px,246.82px) rotate(-90.00deg)}33.33%{transform:translate(200.00px,237.67px) rotate(-90.00deg)}35.42%{transform:translate(200.00px,228.16px) rotate(-90.00deg)}37.50%{transform:translate(200.00px,218.35px) rotate(-90.00deg)}39.58%{transform:translate(200.00px,208.26px) rotate(-90.00deg)}41.67%{transform:translate(200.00px,197.95px) rotate(-90.00deg)}43.75%{transform:translate(200.00px,187.46px) rotate(-90.00deg)}45.83%{transform:translate(200.00px,176.83px) rotate(-90.00deg)}47.92%{transform:translate(200.00px,166.10px) rotate(-90.00deg)}50.00%{transform:translate(200.00px,155.33px) rotate(-90.00deg)}52.08%{transform:translate(200.00px,144.56px) rotate(-90.00deg)}54.17%{transform:translate(200.01px,133.84px) rotate(-87.87deg)}56.25%{transform:translate(201.92px,123.44px) rotate(-68.90deg)}58.33%{transform:translate(208.37px,115.38px) rotate(-33.48deg)}60.42%{transform:translate(218.08px,112.20px) rotate(-5.72deg)}62.50%{transform:translate(228.16px,112.00px) rotate(0.00deg)}64.58%{transform:translate(237.97px,112.00px) rotate(0.00deg)}66.67%{transform:translate(247.48px,112.00px) rotate(0.00deg)}68.75%{transform:translate(256.63px,112.00px) rotate(0.00deg)}70.83%{transform:translate(265.39px,111.99px) rotate(-0.75deg)}72.92%{transform:translate(273.54px,110.54px) rotate(-22.54deg)}75.00%{transform:translate(279.58px,105.69px) rotate(-55.68deg)}77.08%{transform:translate(282.13px,98.84px) rotate(-81.19deg)}79.17%{transform:translate(282.50px,92.03px) rotate(-90.00deg)}81.25%{transform:translate(282.50px,85.75px) rotate(-90.00deg)}83.33%{transform:translate(282.50px,80.06px) rotate(-90.00deg)}85.42%{transform:translate(282.50px,74.98px) rotate(-90.00deg)}87.50%{transform:translate(282.50px,70.53px) rotate(-90.00deg)}89.58%{transform:translate(282.50px,66.74px) rotate(-90.00deg)}91.67%{transform:translate(282.50px,63.61px) rotate(-90.00deg)}93.75%{transform:translate(282.50px,61.16px) rotate(-90.00deg)}95.83%{transform:translate(282.50px,59.41px) rotate(-90.00deg)}97.92%{transform:translate(282.50px,58.35px) rotate(-90.00deg)}100.00%{transform:translate(282.50px,58.00px) rotate(-90.00deg)}}
+@keyframes arm{0%{transform:rotate(0deg)}1.8%{transform:rotate(0deg)}8.2%{transform:rotate(-82deg)}23.6%{transform:rotate(-82deg)}30%{transform:rotate(0deg)}31.8%{transform:rotate(0deg)}38.2%{transform:rotate(-82deg)}53.6%{transform:rotate(-82deg)}60%{transform:rotate(0deg)}61.8%{transform:rotate(0deg)}68.2%{transform:rotate(-82deg)}83.6%{transform:rotate(-82deg)}90%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+
+/* Process */
+.process { background: var(--steel); }
+.steps {
+  list-style: none; counter-reset: step;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem;
+}
+.steps li { counter-increment: step; border-top: 4px solid var(--graphite); padding-top: 1rem; }
+.steps li::before {
+  content: counter(step);
+  display: block; font-weight: 800; font-stretch: 75%;
+  font-size: 2.5rem; line-height: 1; color: var(--amber-deep); margin-bottom: .6rem;
+}
+.steps p { color: var(--muted); }
+
+/* Other services */
+.services-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem 2rem; }
+.service p { color: var(--muted); }
+
+/* Service illustrations: final state is the default; the start state applies only
+   with JS and motion allowed, and the scene plays once when it scrolls into view. */
+.illus { width: 100%; height: auto; aspect-ratio: 3 / 2; border-radius: 6px; margin-bottom: 1rem; display: block; }
+.illus * { transform-box: view-box; }
+.illus .cam   { transform-origin: 62px 61px; transition: transform 1.8s cubic-bezier(.45,0,.25,1); }
+.illus .car   { transition: transform 1.3s cubic-bezier(.2,.7,.3,1); }
+.illus .scan  { transition: opacity .3s 1.3s; }
+.illus .boom  { transform-origin: 66px 103px; transform: rotate(-72deg); transition: transform 1.2s 1.7s cubic-bezier(.45,0,.25,1); }
+.illus .door-l { transform: translateX(-44px); transition: transform 1.4s .4s cubic-bezier(.45,0,.25,1); }
+.illus .door-r { transform: translateX(44px);  transition: transform 1.4s .4s cubic-bezier(.45,0,.25,1); }
+.illus .check { stroke-dasharray: 20; stroke-dashoffset: 0; transition: stroke-dashoffset .4s; }
+.illus .c1 { transition-delay: .4s; } .illus .c2 { transition-delay: .9s; } .illus .c3 { transition-delay: 1.4s; }
+.illus .led { fill: #F2A900; transition: fill .3s; }
+.illus .l1 { transition-delay: .4s; } .illus .l2 { transition-delay: .9s; } .illus .l3 { transition-delay: 1.4s; }
+.illus .panel { fill: #3D6A94; transition: fill 1.2s .3s; }
+.illus .level { transform-origin: 0 170px; transition: transform 2.4s .8s ease-out; }
+.illus .flow  { stroke-dasharray: 6 6; }
+.illus .trip  { transition: transform .35s 1.1s cubic-bezier(.3,1.4,.5,1); }
+.illus .bulb  { fill: #F2A900; transition: fill .3s 1.5s; }
+.illus .glow  { transition: opacity .5s 1.5s; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .js .illus:not(.in-view) .cam   { transform: rotate(-22deg); }
+  .js .illus:not(.in-view) .car   { transform: translateX(70px); }
+  .js .illus:not(.in-view) .scan  { opacity: 0; }
+  .js .illus:not(.in-view) .boom  { transform: rotate(0); }
+  .js .illus:not(.in-view) .door-l,
+  .js .illus:not(.in-view) .door-r { transform: none; }
+  .js .illus:not(.in-view) .check { stroke-dashoffset: 20; }
+  .js .illus:not(.in-view) .led   { fill: #5B6670; }
+  .js .illus:not(.in-view) .panel { fill: #24384C; }
+  .js .illus:not(.in-view) .level { transform: scaleY(.15); }
+  .js .illus:not(.in-view) .trip  { transform: translateY(15px); }
+  .js .illus:not(.in-view) .bulb  { fill: #5B6670; }
+  .js .illus:not(.in-view) .glow  { opacity: 0; }
+  .illus.in-view .rec  { animation: blink .6s 4 steps(1); }
+  .illus.in-view .flow { animation: flow .8s linear 5; }
+}
+@keyframes flow { to { stroke-dashoffset: -12; } }
+
+/* Why us */
+.why { background: var(--graphite); color: #fff; }
+.why .lead { color: #C9D0D6; }
+.why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem 3rem; margin-top: 2.5rem; }
+.why-grid div { border-left: 4px solid var(--amber); padding-left: 1.1rem; }
+.why-grid p { color: #C9D0D6; }
+
+/* Contact */
+.contact-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 3rem; }
+.contact-direct a.big-phone {
+  display: block; font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 800; font-stretch: 75%;
+  text-decoration: none; margin: 1rem 0 .25rem;
+}
+.contact-direct .hours { color: var(--muted); margin-bottom: 1.5rem; }
+.contact-direct .btn { margin: 0 .5rem .75rem 0; }
+.contact-direct .btn-outline { color: var(--ink); }
+.contact-direct .btn-outline:hover { background: var(--steel); }
+
+form.quote {
+  background: #fff; border: 1px solid var(--line); border-radius: 8px;
+  padding: 1.75rem; display: grid; gap: 1rem;
+}
+form.quote h3 { margin-bottom: 0; }
+form.quote .hint { color: var(--muted); font-size: .95rem; margin-top: -.5rem; }
+.field { display: grid; gap: .35rem; }
+.field label { font-weight: 600; font-size: .95rem; }
+.field input, .field select, .field textarea {
+  font: inherit; padding: .7rem .8rem;
+  border: 1px solid #AEB7BF; border-radius: 6px; background: #fff; color: var(--ink);
+}
+.field textarea { min-height: 96px; resize: vertical; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.form-error { color: #B3261E; font-weight: 600; min-height: 1.4em; }
+
+/* Footer */
+.site-footer { background: var(--ink); color: #AEB7BF; padding: 2.5rem 0; font-size: .95rem; }
+.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+.site-footer strong { color: #fff; }
+
+/* Floating WhatsApp (mobile) */
+.wa-float {
+  display: none; position: fixed; right: 16px; bottom: 16px; z-index: 60;
+  background: #25D366; color: #08361C; font-weight: 700; text-decoration: none;
+  padding: .8rem 1.1rem; border-radius: 999px; box-shadow: 0 4px 14px rgba(0,0,0,.25);
+}
+
+@media (max-width: 900px) {
+  .hero .wrap, .gates-grid, .contact-grid { grid-template-columns: 1fr; }
+  .hero-text { padding-bottom: 1rem; }
+  .gate-art { max-width: 520px; margin: 0 auto; }
+  .steps { grid-template-columns: repeat(2, 1fr); }
+  .services-list { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 720px) {
+  .nav-toggle { display: block; }
+  .header-phone { display: none; }
+  .main-nav { display: none; position: absolute; top: 68px; left: 0; right: 0; background: var(--graphite); border-top: 1px solid var(--graphite-2); }
+  .main-nav.open { display: block; }
+  .main-nav ul { flex-direction: column; gap: 0; padding: .5rem 1.25rem 1rem; }
+  .main-nav a { display: block; padding: .7rem 0; }
+  section { padding: 3.5rem 0; }
+  .steps, .services-list, .why-grid, .field-row { grid-template-columns: 1fr; }
+  .wa-float { display: inline-block; }
+  body { padding-bottom: 70px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .gate-art .leaf, .gate-art .lamp { animation: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="#acasa" class="logo"><span class="logo-mark">P</span>PInstall</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="meniu">Meniu</button>
+    <nav class="main-nav" id="meniu" aria-label="Navigare principală">
+      <ul>
+        <li><a href="#porti">Porți automate</a></li>
+        <li><a href="#servicii">Alte servicii</a></li>
+        <li><a href="#cum-lucram">Cum lucrăm</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="header-phone" href="tel:+40722551162"><span>Tel.</span> 0722 551 162</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="acasa">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1>Automatizări porți în Timișoara și împrejurimi</h1>
+      <p>Montăm, reparăm și întreținem motoare pentru porți batante și culisante. Facem și camere de supraveghere, sisteme de parcare și uși automate.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">Cere ofertă gratuită</a>
+        <a class="btn btn-outline" href="tel:+40722551162">Sună acum</a>
+      </div>
+      <p class="hero-note">Răspundem de luni până vineri, între 9:00 și 18:00.</p>
+    </div>
+
+    <svg class="gate-art" viewBox="0 0 520 380" role="img" aria-label="Ilustrație: poartă batantă cu două canate care se deschide automat">
+      <!-- driveway behind the gate -->
+      <polygon points="150,380 370,380 300,250 220,250" fill="#3A424B"/>
+      <line x1="260" y1="262" x2="260" y2="380" stroke="#5B6670" stroke-width="4" stroke-dasharray="14 12"/>
+      <!-- house silhouette -->
+      <rect x="200" y="150" width="120" height="100" fill="#3A424B"/>
+      <polygon points="190,152 260,104 330,152" fill="#46505A"/>
+      <rect x="248" y="200" width="24" height="50" fill="#2B3138"/>
+      <rect x="215" y="172" width="22" height="20" fill="#F2A900" opacity=".55"/>
+      <rect x="283" y="172" width="22" height="20" fill="#F2A900" opacity=".55"/>
+      <!-- ground -->
+      <rect x="0" y="372" width="520" height="8" fill="#5B6670"/>
+      <!-- posts -->
+      <rect x="30" y="110" width="32" height="262" fill="#E6E9EC"/>
+      <rect x="458" y="110" width="32" height="262" fill="#E6E9EC"/>
+      <rect x="26" y="104" width="40" height="10" fill="#CDD3D9"/>
+      <rect x="454" y="104" width="40" height="10" fill="#CDD3D9"/>
+      <!-- signal lamp -->
+      <rect x="36" y="84" width="20" height="20" rx="3" fill="#CDD3D9"/>
+      <circle class="lamp" cx="46" cy="80" r="11" fill="#F2A900"/>
+      <!-- left leaf -->
+      <g class="leaf leaf-l">
+        <rect x="62" y="150" width="196" height="200" fill="none" stroke="#E6E9EC" stroke-width="8"/>
+        <line x1="62" y1="250" x2="258" y2="250" stroke="#E6E9EC" stroke-width="6"/>
+        <g stroke="#E6E9EC" stroke-width="5">
+          <line x1="90" y1="150" x2="90" y2="350"/><line x1="118" y1="150" x2="118" y2="350"/>
+          <line x1="146" y1="150" x2="146" y2="350"/><line x1="174" y1="150" x2="174" y2="350"/>
+          <line x1="202" y1="150" x2="202" y2="350"/><line x1="230" y1="150" x2="230" y2="350"/>
+        </g>
+        <rect x="70" y="262" width="80" height="14" rx="4" fill="#F2A900"/>
+      </g>
+      <!-- right leaf -->
+      <g class="leaf leaf-r">
+        <rect x="262" y="150" width="196" height="200" fill="none" stroke="#E6E9EC" stroke-width="8"/>
+        <line x1="262" y1="250" x2="458" y2="250" stroke="#E6E9EC" stroke-width="6"/>
+        <g stroke="#E6E9EC" stroke-width="5">
+          <line x1="290" y1="150" x2="290" y2="350"/><line x1="318" y1="150" x2="318" y2="350"/>
+          <line x1="346" y1="150" x2="346" y2="350"/><line x1="374" y1="150" x2="374" y2="350"/>
+          <line x1="402" y1="150" x2="402" y2="350"/><line x1="430" y1="150" x2="430" y2="350"/>
+        </g>
+        <rect x="370" y="262" width="80" height="14" rx="4" fill="#F2A900"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class="gates" id="porti">
+  <div class="wrap gates-grid">
+    <div>
+      <div class="section-head">
+        <h2>Porți automate</h2>
+        <p class="lead">Alegem motorul după dimensiunea și greutatea porții tale, nu după ce avem pe stoc. Îți explicăm diferențele și îți dăm variante pentru bugete diferite.</p>
+      </div>
+      <ul class="gate-types">
+        <li>
+          <h3>Porți batante</h3>
+          <p>Motoare cu braț sau cu piston pentru porți cu unul sau două canate, cu fotocelule de siguranță și lampă de semnalizare.</p>
+        </li>
+        <li>
+          <h3>Porți culisante</h3>
+          <p>Motor, cremalieră și limitatoare de cursă, potrivite pentru porți ușoare de curte sau porți grele industriale.</p>
+        </li>
+        <li>
+          <h3>Reparații și înlocuiri</h3>
+          <p>Poarta nu mai răspunde la telecomandă, se oprește la jumătate sau motorul e vechi? Venim, găsim cauza și îți spunem dacă merită reparat sau înlocuit.</p>
+        </li>
+        <li>
+          <h3>Control de pe telefon</h3>
+          <p>Deschizi poarta din aplicație sau cu un apel, inclusiv când nu ești acasă.</p>
+        </li>
+      </ul>
+    </div>
+    <div class="gates-photo">
+      <svg class="park-scene" viewBox="0 0 400 300" role="img" aria-label="Ilustrație: mașinuțe care intră pe sub o barieră ce se ridică și se parchează în locurile marcate din interior">
+        <defs>
+          <g id="car">
+            <rect x="-17" y="-9" width="34" height="18" rx="5" fill="currentColor"/>
+            <rect x="-5" y="-9" width="10" height="18" fill="#000" opacity=".08"/>
+            <rect x="3" y="-6.5" width="6" height="13" rx="1.5" fill="#1D2228" opacity=".85"/>
+            <rect x="-12" y="-6.5" width="4" height="13" rx="1" fill="#1D2228" opacity=".85"/>
+            <rect x="15.5" y="-7.5" width="2" height="4" fill="#FFF6C9"/>
+            <rect x="15.5" y="3.5" width="2" height="4" fill="#FFF6C9"/>
+            <rect x="-17.5" y="-7.5" width="1.5" height="4" fill="#B3261E"/>
+            <rect x="-17.5" y="3.5" width="1.5" height="4" fill="#B3261E"/>
+          </g>
+        </defs>
+        <rect width="400" height="300" fill="#2B3138"/>
+        <rect y="222" width="400" height="78" fill="#3A424B"/>
+        <line x1="0" y1="266" x2="400" y2="266" stroke="#5B6670" stroke-width="3" stroke-dasharray="14 12"/>
+        <rect x="20" y="20" width="360" height="202" fill="#46505A"/>
+        <rect x="35" y="28" width="55" height="60" fill="none" stroke="#E6E9EC" stroke-opacity=".45" stroke-width="1.5"/><rect x="90" y="28" width="55" height="60" fill="#F2A900" fill-opacity=".14" stroke="#F2A900" stroke-width="1.8"/><rect x="145" y="28" width="55" height="60" fill="none" stroke="#E6E9EC" stroke-opacity=".45" stroke-width="1.5"/><rect x="200" y="28" width="55" height="60" fill="none" stroke="#E6E9EC" stroke-opacity=".45" stroke-width="1.5"/><rect x="255" y="28" width="55" height="60" fill="#F2A900" fill-opacity=".14" stroke="#F2A900" stroke-width="1.8"/><rect x="310" y="28" width="55" height="60" fill="none" stroke="#E6E9EC" stroke-opacity=".45" stroke-width="1.5"/><rect x="35" y="150" width="55" height="60" fill="none" stroke="#E6E9EC" stroke-opacity=".45" stroke-width="1.5"/><rect x="90" y="150" width="55" height="60" fill="none" stroke="#E6E9EC" stroke-opacity=".45" stroke-width="1.5"/><rect x="255" y="150" width="55" height="60" fill="none" stroke="#E6E9EC" stroke-opacity=".45" stroke-width="1.5"/><rect x="310" y="150" width="55" height="60" fill="#F2A900" fill-opacity=".14" stroke="#F2A900" stroke-width="1.8"/>
+        <path d="M20 222 V20 H380 V222" fill="none" stroke="#CDD3D9" stroke-width="6"/>
+        <rect x="17" y="219" width="148" height="6" fill="#CDD3D9"/>
+        <rect x="235" y="219" width="148" height="6" fill="#CDD3D9"/>
+        <use href="#car" style="color:#9FB3C4" transform="translate(62.5 58) rotate(-90)"/><use href="#car" style="color:#E6E9EC" transform="translate(227.5 58) rotate(90)"/><use href="#car" style="color:#3D6A94" transform="translate(337.5 58) rotate(-90)"/><use href="#car" style="color:#5B6670" transform="translate(62.5 180) rotate(90)"/><use href="#car" style="color:#C98A00" transform="translate(282.5 180) rotate(90)"/>
+        <use class="pcar c1" href="#car" style="color:#F2A900"/>
+        <use class="pcar c2" href="#car" style="color:#DCE3E8"/>
+        <use class="pcar c3" href="#car" style="color:#C98A00"/>
+        <rect x="136" y="201" width="29" height="32" rx="3" fill="#F2A900"/>
+        <rect x="141" y="207" width="19" height="14" fill="#2B3138"/>
+        <rect x="235" y="209" width="9" height="14" rx="1" fill="#E6E9EC"/>
+        <g class="arm">
+          <rect x="165" y="217" width="70" height="6" rx="1.5" fill="#F7F8F9"/>
+          <rect x="180" y="217" width="10" height="6" fill="#F2A900"/>
+          <rect x="200" y="217" width="10" height="6" fill="#F2A900"/>
+          <rect x="220" y="217" width="10" height="6" fill="#F2A900"/>
+        </g>
+        <circle cx="165" cy="220" r="5" fill="#1D2228"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="cum-lucram">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Cum lucrăm</h2>
+    </div>
+    <ol class="steps">
+      <li>
+        <h3>Ne scrii</h3>
+        <p>Pe WhatsApp, telefonic sau prin formular. O poză cu poarta ne ajută mult.</p>
+      </li>
+      <li>
+        <h3>Venim la măsurători</h3>
+        <p>Verificăm poarta, stâlpii și alimentarea electrică. Consultanța este gratuită.</p>
+      </li>
+      <li>
+        <h3>Primești oferta</h3>
+        <p>Cu fiecare componentă și manopera trecute separat, ca să știi exact pe ce plătești.</p>
+      </li>
+      <li>
+        <h3>Montăm și reglăm</h3>
+        <p>Programăm telecomenzile, îți arătăm cum funcționează și primești garanție la lucrare.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="servicii">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Alte servicii</h2>
+      <p class="lead">Pentru case, blocuri, firme și parcări.</p>
+    </div>
+    <div class="services-list">
+      <article class="service">
+        <svg class="illus" viewBox="0 0 300 200" role="img" aria-label="Ilustrație: cameră de supraveghere care urmărește intrarea unei case">
+          <rect width="300" height="200" fill="#2B3138"/>
+          <rect y="180" width="300" height="20" fill="#3A424B"/>
+          <rect x="150" y="90" width="120" height="90" fill="#3A424B"/>
+          <polygon points="140,92 210,45 280,92" fill="#46505A"/>
+          <rect x="198" y="135" width="24" height="45" fill="#2B3138"/>
+          <rect x="165" y="105" width="22" height="20" fill="#F2A900" opacity=".55"/>
+          <rect x="233" y="105" width="22" height="20" fill="#F2A900" opacity=".55"/>
+          <rect x="30" y="40" width="14" height="140" fill="#E6E9EC"/>
+          <rect x="44" y="58" width="18" height="6" fill="#CDD3D9"/>
+          <g class="cam">
+            <polygon points="110,61 290,110 255,185" fill="#F2A900" opacity=".16"/>
+            <rect x="56" y="45" width="54" height="6" rx="2" fill="#CDD3D9"/>
+            <rect x="58" y="50" width="46" height="22" rx="4" fill="#E6E9EC"/>
+            <circle cx="104" cy="61" r="7" fill="#1D2228"/>
+            <circle class="rec" cx="68" cy="61" r="3" fill="#F2A900"/>
+          </g>
+        </svg>
+        <h3>Camere de supraveghere</h3>
+        <p>Sisteme HD și 4K, cu acces la imagini de pe telefon.</p>
+      </article>
+      <article class="service">
+        <svg class="illus" viewBox="0 0 300 200" role="img" aria-label="Ilustrație: barieră de parcare care se ridică la semnalul telecomenzii din mașină">
+          <rect width="300" height="200" fill="#2B3138"/>
+          <rect y="152" width="300" height="48" fill="#3A424B"/>
+          <line x1="0" y1="178" x2="300" y2="178" stroke="#5B6670" stroke-width="3" stroke-dasharray="14 12"/>
+          <rect x="258" y="108" width="6" height="44" fill="#CDD3D9"/>
+          <rect x="124" y="124" width="5" height="28" fill="#CDD3D9"/>
+          <rect x="116" y="110" width="21" height="20" rx="2" fill="#E6E9EC"/>
+          <rect x="121" y="115" width="11" height="3" fill="#1D2228"/>
+          <circle class="led l3" cx="126.5" cy="124" r="2.2"/>
+          <g class="scan" fill="none" stroke="#F2A900" stroke-width="3" stroke-linecap="round">
+            <path d="M166 110 A8 8 0 0 0 166 126"/>
+            <path d="M160 104 A14 14 0 0 0 160 132"/>
+            <path d="M154 98 A20 20 0 0 0 154 138" opacity=".6"/>
+          </g>
+          <g class="car">
+            <polygon points="192,128 205,110 245,110 258,128" fill="#CDD3D9"/>
+            <polygon points="198,127 208,114 224,114 224,127" fill="#3A424B"/>
+            <polygon points="228,127 228,114 242,114 252,127" fill="#3A424B"/>
+            <rect x="175" y="126" width="100" height="24" rx="6" fill="#E6E9EC"/>
+            <rect x="172" y="134" width="7" height="12" rx="1" fill="#F2A900"/>
+            <circle cx="198" cy="151" r="9" fill="#1D2228"/>
+            <circle cx="252" cy="151" r="9" fill="#1D2228"/>
+          </g>
+          <g class="boom">
+            <rect x="60" y="98" width="200" height="10" rx="3" fill="#E6E9EC"/>
+            <rect x="100" y="98" width="20" height="10" fill="#F2A900"/>
+            <rect x="150" y="98" width="20" height="10" fill="#F2A900"/>
+            <rect x="200" y="98" width="20" height="10" fill="#F2A900"/>
+            <rect x="240" y="98" width="16" height="10" fill="#F2A900"/>
+          </g>
+          <rect x="40" y="90" width="34" height="62" rx="3" fill="#F2A900"/>
+          <rect x="38" y="85" width="38" height="6" fill="#C98A00"/>
+          <circle cx="66" cy="103" r="4" fill="#2B3138"/>
+          <line x1="50" y1="85" x2="50" y2="66" stroke="#E6E9EC" stroke-width="3"/>
+          <circle cx="50" cy="64" r="4" fill="#E6E9EC"/>
+        </svg>
+        <h3>Sisteme de parcare</h3>
+        <p>Bariere automate cu acces prin telecomandă, card sau de pe telefon.</p>
+      </article>
+      <article class="service">
+        <svg class="illus" viewBox="0 0 300 200" role="img" aria-label="Ilustrație: ușă automată de sticlă care se deschide când senzorul detectează o persoană">
+          <rect width="300" height="200" fill="#2B3138"/>
+          <rect y="172" width="300" height="28" fill="#3A424B"/>
+          <rect x="53" y="48" width="194" height="124" fill="#3A424B"/>
+          <rect x="120" y="70" width="60" height="6" fill="#F2A900" opacity=".55"/>
+          <rect x="130" y="130" width="40" height="42" fill="#46505A"/>
+          <polygon points="150,54 118,172 182,172" fill="#F2A900" opacity=".12"/>
+          <g class="door-l">
+            <rect x="104" y="50" width="46" height="120" fill="#A9BCCB" fill-opacity=".3" stroke="#E6E9EC" stroke-width="3"/>
+            <rect x="142" y="100" width="3" height="22" fill="#E6E9EC"/>
+          </g>
+          <g class="door-r">
+            <rect x="150" y="50" width="46" height="120" fill="#A9BCCB" fill-opacity=".3" stroke="#E6E9EC" stroke-width="3"/>
+            <rect x="155" y="100" width="3" height="22" fill="#E6E9EC"/>
+          </g>
+          <rect x="55" y="50" width="48" height="120" fill="#A9BCCB" fill-opacity=".18" stroke="#CDD3D9" stroke-width="2"/>
+          <rect x="197" y="50" width="48" height="120" fill="#A9BCCB" fill-opacity=".18" stroke="#CDD3D9" stroke-width="2"/>
+          <rect x="47" y="40" width="206" height="135" fill="none" stroke="#CDD3D9" stroke-width="6"/>
+          <rect x="47" y="28" width="206" height="18" fill="#E6E9EC"/>
+          <rect x="140" y="46" width="20" height="7" fill="#1D2228"/>
+          <circle class="rec" cx="150" cy="49.5" r="2" fill="#F2A900"/>
+        </svg>
+        <h3>Uși automate și control acces</h3>
+        <p>Acces cu card, cod sau de pe telefon pentru birouri și spații comerciale.</p>
+      </article>
+      <article class="service">
+        <svg class="illus" viewBox="0 0 300 200" role="img" aria-label="Ilustrație: centrală de comandă verificată, cu listă de verificări bifate">
+          <rect width="300" height="200" fill="#2B3138"/>
+          <rect x="48" y="44" width="14" height="140" fill="#46505A"/>
+          <rect x="60" y="40" width="100" height="130" rx="4" fill="#E6E9EC"/>
+          <polygon points="160,42 186,52 186,160 160,168" fill="#CDD3D9"/>
+          <rect x="72" y="52" width="76" height="80" fill="#3A424B"/>
+          <rect x="80" y="60" width="26" height="18" fill="#5B6670"/>
+          <rect x="112" y="60" width="28" height="8" fill="#CDD3D9"/>
+          <rect x="112" y="72" width="28" height="8" fill="#CDD3D9"/>
+          <g fill="#CDD3D9"><rect x="80" y="116" width="6" height="10"/><rect x="90" y="116" width="6" height="10"/><rect x="100" y="116" width="6" height="10"/><rect x="110" y="116" width="6" height="10"/><rect x="120" y="116" width="6" height="10"/><rect x="130" y="116" width="6" height="10"/></g>
+          <circle class="led l1" cx="88" cy="150" r="5"/>
+          <circle class="led l2" cx="110" cy="150" r="5"/>
+          <circle class="led l3" cx="132" cy="150" r="5"/>
+          <g fill="none" stroke="#F2A900" stroke-linecap="round">
+            <line x1="104" y1="104" x2="140" y2="84" stroke-width="8"/>
+            <circle cx="148" cy="79" r="9" stroke-width="6" stroke-dasharray="44 12.5" transform="rotate(-150 148 79)"/>
+          </g>
+          <rect x="205" y="50" width="75" height="112" rx="4" fill="#F7F8F9"/>
+          <rect x="226" y="44" width="34" height="10" rx="3" fill="#5B6670"/>
+          <g fill="none" stroke="#5B6670" stroke-width="2">
+            <rect x="214" y="70" width="16" height="16" rx="2"/>
+            <rect x="214" y="100" width="16" height="16" rx="2"/>
+            <rect x="214" y="130" width="16" height="16" rx="2"/>
+          </g>
+          <g fill="#CDD3D9"><rect x="236" y="75" width="36" height="6" rx="2"/><rect x="236" y="105" width="30" height="6" rx="2"/><rect x="236" y="135" width="34" height="6" rx="2"/></g>
+          <g fill="none" stroke="#C98A00" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+            <path class="check c1" d="M217 78 l4 4 l8 -9"/>
+            <path class="check c2" d="M217 108 l4 4 l8 -9"/>
+            <path class="check c3" d="M217 138 l4 4 l8 -9"/>
+          </g>
+        </svg>
+        <h3>Contract de mentenanță</h3>
+        <p>Verificări periodice și intervenție prioritară când apare o problemă.</p>
+      </article>
+      <article class="service">
+        <svg class="illus" viewBox="0 0 300 200" role="img" aria-label="Ilustrație: tablou electric reparat, siguranța revine și becul se aprinde, alimentat și de un panou fotovoltaic">
+          <rect width="300" height="200" fill="#2B3138"/>
+          <rect y="172" width="300" height="28" fill="#3A424B"/>
+          <!-- light bulb -->
+          <line x1="205" y1="0" x2="205" y2="52" stroke="#CDD3D9" stroke-width="2"/>
+          <circle class="glow" cx="205" cy="74" r="30" fill="#F2A900" opacity=".18"/>
+          <rect x="198" y="52" width="14" height="10" rx="2" fill="#CDD3D9"/>
+          <circle class="bulb" cx="205" cy="74" r="13"/>
+          <!-- solar panel feeding the board -->
+          <line x1="252" y1="146" x2="252" y2="172" stroke="#CDD3D9" stroke-width="4"/>
+          <polygon class="panel" points="218,150 236,118 290,118 272,150"/>
+          <g stroke="#9FB3C4" stroke-width="1.5">
+            <line x1="227" y1="134" x2="281" y2="134"/>
+            <line x1="236" y1="150" x2="254" y2="118"/><line x1="254" y1="150" x2="272" y2="118"/>
+          </g>
+          <path class="flow" d="M218 150 H180 V140 H152" fill="none" stroke="#F2A900" stroke-width="3"/>
+          <!-- distribution board -->
+          <rect x="40" y="36" width="112" height="134" rx="4" fill="#E6E9EC"/>
+          <rect x="50" y="48" width="92" height="110" fill="#3A424B"/>
+          <rect x="50" y="78" width="92" height="3" fill="#5B6670"/>
+          <rect x="50" y="128" width="92" height="3" fill="#5B6670"/>
+          <g fill="#F7F8F9">
+            <rect x="56" y="62" width="13" height="34" rx="1"/><rect x="73" y="62" width="13" height="34" rx="1"/>
+            <rect x="90" y="62" width="13" height="34" rx="1"/><rect x="107" y="62" width="13" height="34" rx="1"/>
+            <rect x="124" y="62" width="13" height="34" rx="1"/>
+            <rect x="56" y="112" width="13" height="34" rx="1"/><rect x="73" y="112" width="13" height="34" rx="1"/>
+            <rect x="90" y="112" width="13" height="34" rx="1"/>
+          </g>
+          <g fill="#1D2228">
+            <rect x="59" y="66" width="7" height="11"/><rect x="76" y="66" width="7" height="11"/>
+            <rect x="93" y="66" width="7" height="11"/><rect x="127" y="66" width="7" height="11"/>
+            <rect x="59" y="116" width="7" height="11"/><rect x="76" y="116" width="7" height="11"/>
+            <rect x="93" y="116" width="7" height="11"/>
+            <rect class="trip" x="110" y="66" width="7" height="11"/>
+          </g>
+          <circle class="led l3" cx="113.5" cy="56" r="3"/>
+          <polygon points="122,140 136,140 129,152" fill="none"/>
+          <polygon points="118,154 140,154 129,136" fill="#F2A900"/>
+          <polygon points="130,140 126,147 129,147 127,152 133,145 130,145" fill="#1D2228"/>
+        </svg>
+        <h3>Reparații electrice</h3>
+        <p>Găsim și remediem defectele: siguranțe care sar, prize și circuite fără curent, probleme la instalațiile fotovoltaice.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <h2>De ce PInstall</h2>
+    <p class="lead">Vorbești direct cu omul care îți montează poarta, de la prima întrebare până după montaj.</p>
+    <div class="why-grid">
+      <div>
+        <h3>Consultanță gratuită</h3>
+        <p>Venim, ne uităm și îți spunem sincer ce soluție se potrivește.</p>
+      </div>
+      <div>
+        <h3>Garanție la lucrare</h3>
+        <p>Un an garanție pentru montaj, plus garanția producătorului pentru echipamente.</p>
+      </div>
+      <div>
+        <h3>Ofertă clară</h3>
+        <p>Componentele și manopera sunt trecute separat, fără costuri ascunse.</p>
+      </div>
+      <div>
+        <h3>Service după montaj</h3>
+        <p>Nu dispărem după ce încasăm. Te ajutăm și cu reglaje, telecomenzi noi sau reparații.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-direct">
+      <h2>Cere o ofertă</h2>
+      <p class="lead">Cel mai repede ne găsești pe telefon sau pe WhatsApp.</p>
+      <a class="big-phone" href="tel:+40722551162">0722 551 162</a>
+      <p class="hours">Luni – vineri, 9:00 – 18:00</p>
+      <a class="btn btn-primary" href="https://wa.me/40722551162" target="_blank" rel="noopener">Scrie pe WhatsApp</a>
+      <a class="btn btn-outline" href="mail.html">Trimite email</a>
+    </div>
+
+    <form class="quote" id="quoteForm" novalidate>
+      <h3>Descrie-ne lucrarea</h3>
+      <p class="hint">Mesajul se deschide în WhatsApp, gata de trimis.</p>
+      <div class="field-row">
+        <div class="field">
+          <label for="nume">Nume</label>
+          <input id="nume" name="nume" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="localitate">Localitate</label>
+          <input id="localitate" name="localitate" placeholder="ex. Dumbrăvița">
+        </div>
+      </div>
+      <div class="field">
+        <label for="serviciu">Ce te interesează</label>
+        <select id="serviciu" name="serviciu">
+          <option>Automatizare poartă batantă</option>
+          <option>Automatizare poartă culisantă</option>
+          <option>Reparație poartă automată</option>
+          <option>Camere de supraveghere</option>
+          <option>Sistem de parcare / barieră</option>
+          <option>Ușă automată / control acces</option>
+          <option>Panouri fotovoltaice</option>
+          <option>Altceva</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="detalii">Detalii</label>
+        <textarea id="detalii" name="detalii" placeholder="ex. poartă din fier, 2 canate, 4 m lățime, există curent la stâlp"></textarea>
+      </div>
+      <p class="form-error" id="formError" role="alert"></p>
+      <button class="btn btn-primary" type="submit">Trimite pe WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>PInstall</strong> · Timișoara</p>
+    <!-- TODO: completează datele firmei (obligatorii legal): denumire SRL/PFA, CUI, nr. Registrul Comerțului, adresă sediu.
+         Adaugă și link spre Politica de confidențialitate și, dacă e cazul, siglele ANPC. -->
+    <p>&copy; <span id="year">2026</span> PInstall. Toate drepturile rezervate.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/40722551162" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('meniu');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  nav.addEventListener('click', e => {
+    if (e.target.tagName === 'A') { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', false); }
+  });
+
+  // Play each service illustration once, when it scrolls into view
+  const scenes = document.querySelectorAll('.illus, .park-scene');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (en.isIntersecting) { en.target.classList.add('in-view'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.5 });
+    scenes.forEach(s => io.observe(s));
+  } else {
+    scenes.forEach(s => s.classList.add('in-view'));
+  }
+
+  document.getElementById('quoteForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = e.target;
+    const err = document.getElementById('formError');
+    if (!f.nume.value.trim()) {
+      err.textContent = 'Scrie-ți numele ca să știm cui răspundem.';
+      f.nume.focus();
+      return;
+    }
+    err.textContent = '';
+    const text =
+      'Bună ziua, sunt ' + f.nume.value.trim() +
+      (f.localitate.value.trim() ? ' din ' + f.localitate.value.trim() : '') + '.\n' +
+      'Mă interesează: ' + f.serviciu.value + '.\n' +
+      (f.detalii.value.trim() ? 'Detalii: ' + f.detalii.value.trim() : '');
+    window.open('https://wa.me/40722551162?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  });
+</script>
+</body>
+</html>
